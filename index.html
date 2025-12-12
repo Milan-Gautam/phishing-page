@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BusinessWire | Sign In</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+        
+        /* HEADER - Blue background with white text */
+        .header {
+            background-color: #0056a6;
+            color: white;
+            padding: 15px 0;
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-icon {
+            width: 30px;
+            height: 30px;
+            background-color: white;
+            border-radius: 4px;
+            position: relative;
+        }
+        
+        .logo-icon::after {
+            content: "bw";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #0056a6;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        
+        .logo-text {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .logo-tagline {
+            font-size: 11px;
+            opacity: 0.9;
+            margin-left: 10px;
+        }
+        
+        /* MAIN CONTENT */
+        .container {
+            max-width: 400px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+        
+        /* CARD */
+        .login-card {
+            background: white;
+            border-radius: 4px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 40px;
+        }
+        
+        /* TITLE - Blue and bold */
+        .title {
+            color: #0056a6;
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        
+        
+        
+        /* FORM */
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            font-weight: 600;
+            color:grey;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        input[type="email"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        
+        /* FORGOT PASSWORD LINK */
+        .forgot-link {
+            text-align: right;
+            margin-bottom: 25px;
+        }
+        
+        .forgot-link a {
+            color: #0056a6;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        /* CONTINUE BUTTON - Blue */
+        .continue-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #0056a6;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 30px;
+        }
+        
+        /* SIGN UP SECTION */
+        .signup-section {
+            border-top: 1px solid #eee;
+            padding-top: 25px;
+            text-align: center;
+        }
+        
+        .signup-text {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        
+        .signup-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 1px solid #0056a6;
+            color: #0056a6;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #666;
+            font-size: 12px;
+            border-top: 1px solid #eee;
+            margin-top: 40px;
+        }
+        
+        .footer-links {
+            margin-top: 10px;
+        }
+        
+        .footer-links a {
+            color: #0056a6;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER WITH BLUE BACKGROUND -->
+    <div class="header">
+        <div class="header-container">
+            <div class="logo-icon"></div>
+            <div class="logo-text">businesswire</div>
+            <div class="logo-tagline">A BERKSHIRE HATHAWAY COMPANY</div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <div class="login-card">
+            <!-- TITLE - BLUE AND BOLD -->
+            <div class="title">Sign In</div>
+           
+            <!-- FORM -->
+            <form>
+                <div class="form-group">
+                   <label for="email">Email Address:<span style="color: red;">*</span></label>
+
+                    <input type="email" id="email" name="email" placeholder="Enter your email address">
+                </div>
+
+                <div class="forgot-link">
+                    <a href="#">Forgot password</a>
+                </div>
+
+                <button type="submit" class="continue-btn">Continue</button>
+            </form>
+
+            <!-- SIGN UP SECTION -->
+            <div class="signup-section">
+                <div class="signup-text">Don't have an account? <p style= "color: #0056a6;"> Sign up for a free account</p></div>
+                <a href="#" class="signup-btn">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div>&copy; 2025 Business Wire, Inc. All rights reserved.</div>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Help Center</a>
+        </div>
+    </div>
+
+</body>
+</html>
