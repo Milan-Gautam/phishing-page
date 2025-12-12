@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -14,30 +14,37 @@
         body {
             font-family: Arial, sans-serif;
             background-color: #f8f9fa;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
         }
         
         /* HEADER - Blue background with white text */
         .header {
-            background-color: #0056a6;
+            background-color: #1877F2;
             color: white;
-            padding: 15px 0;
+            min-height: 80px;
+            display: flex;
+            align-items: center;
         }
         
         .header-container {
+            width: 100%;
             max-width: 1200px;
             margin: 0 auto;
-            padding: 0 20px;
+            padding: 0 40px;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 15px;
         }
         
         .logo-icon {
-            width: 30px;
-            height: 30px;
+            width: 40px;
+            height: 40px;
             background-color: white;
             border-radius: 4px;
             position: relative;
+            flex-shrink: 0;
         }
         
         .logo-icon::after {
@@ -48,114 +55,147 @@
             transform: translate(-50%, -50%);
             color: #0056a6;
             font-weight: bold;
-            font-size: 16px;
+            font-size: 18px;
         }
         
         .logo-text {
-            font-size: 24px;
+            font-size: 28px;
             font-weight: bold;
+            letter-spacing: -0.5px;
         }
         
         .logo-tagline {
-            font-size: 11px;
+            font-size: 12px;
             opacity: 0.9;
-            margin-left: 10px;
+            margin-left: 15px;
         }
         
         /* MAIN CONTENT */
         .container {
-            max-width: 400px;
+            flex: 1;
+            max-width: 500px;
             margin: 60px auto;
-            padding: 0 20px;
+            padding: 0 40px;
+            width: 100%;
         }
         
-        /* CARD */
+        /* CARD - Remove box surrounding it */
         .login-card {
-            background: white;
-            border-radius: 4px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            padding: 40px;
+            background: transparent;
+            padding: 0;
         }
         
-        /* TITLE - Blue and bold */
+        /* TITLE - Bigger and blue */
         .title {
             color: #0056a6;
-            font-size: 24px;
+            font-size: 32px;
             font-weight: bold;
             text-align: center;
-            margin-bottom: 25px;
+            margin-bottom: 35px;
+            letter-spacing: -0.5px;
         }
-        
-        
         
         /* FORM */
         .form-group {
-            margin-bottom: 20px;
+            margin-bottom: 25px;
         }
         
         label {
             display: block;
             font-weight: 600;
-            color:grey;
-            margin-bottom: 8px;
-            font-size: 14px;
+            color: #666;
+            margin-bottom: 10px;
+            font-size: 15px;
         }
         
         input[type="email"] {
             width: 100%;
-            padding: 12px;
+            padding: 16px;
             border: 1px solid #ccc;
             border-radius: 4px;
-            font-size: 16px;
+            font-size: 18px;
+            background: white;
+            transition: border-color 0.3s;
+        }
+        
+        input[type="email"]:focus {
+            outline: none;
+            border-color: #0056a6;
+            box-shadow: 0 0 0 2px rgba(0, 86, 166, 0.1);
         }
         
         /* FORGOT PASSWORD LINK */
         .forgot-link {
             text-align: right;
-            margin-bottom: 25px;
+            margin-bottom: 30px;
         }
         
         .forgot-link a {
             color: #0056a6;
             text-decoration: none;
-            font-size: 14px;
+            font-size: 15px;
+            font-weight: 500;
+        }
+        
+        .forgot-link a:hover {
+            text-decoration: underline;
         }
         
         /* CONTINUE BUTTON - Blue */
         .continue-btn {
             width: 100%;
-            padding: 12px;
+            padding: 16px;
             background-color: #0056a6;
             color: white;
             border: none;
             border-radius: 4px;
-            font-size: 16px;
+            font-size: 18px;
             font-weight: bold;
             cursor: pointer;
-            margin-bottom: 30px;
+            margin-bottom: 35px;
+            transition: background-color 0.3s;
+        }
+        
+        .continue-btn:hover {
+            background-color: #004080;
         }
         
         /* SIGN UP SECTION */
         .signup-section {
-            border-top: 1px solid #eee;
-            padding-top: 25px;
+            border-top: 1px solid #ddd;
+            padding-top: 30px;
             text-align: center;
         }
         
         .signup-text {
             color: #666;
-            margin-bottom: 15px;
-            font-size: 14px;
+            margin-bottom: 20px;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        
+        .signup-text p {
+            display: inline;
+            color: #0056a6;
+            font-weight: 600;
         }
         
         .signup-btn {
             display: inline-block;
-            padding: 10px 20px;
-            border: 1px solid #0056a6;
+            padding: 14px 32px;
+            border: 2px solid #0056a6;
             color: #0056a6;
             text-decoration: none;
             border-radius: 4px;
             font-weight: bold;
+            font-size: 16px;
+            transition: all 0.3s;
+            background: white;
+        }
+        
+        .signup-btn:hover {
+            background-color: #0056a6;
+            color: white;
         }
         
         /* FOOTER */
@@ -163,19 +203,114 @@
             text-align: center;
             padding: 30px 20px;
             color: #666;
-            font-size: 12px;
+            font-size: 13px;
             border-top: 1px solid #eee;
-            margin-top: 40px;
+            background: white;
         }
         
         .footer-links {
-            margin-top: 10px;
+            margin-top: 12px;
         }
         
         .footer-links a {
             color: #0056a6;
             text-decoration: none;
-            margin: 0 10px;
+            margin: 0 12px;
+            font-size: 13px;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        
+        /* RESPONSIVE STYLES */
+        @media (max-width: 1200px) {
+            .header-container {
+                max-width: 100%;
+                padding: 0 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                min-height: 70px;
+            }
+            
+            .header-container {
+                padding: 0 20px;
+            }
+            
+            .logo-icon {
+                width: 35px;
+                height: 35px;
+            }
+            
+            .logo-text {
+                font-size: 24px;
+            }
+            
+            .logo-tagline {
+                font-size: 11px;
+                margin-left: 10px;
+            }
+            
+            .container {
+                max-width: 100%;
+                padding: 0 25px;
+                margin: 40px auto;
+            }
+            
+            .title {
+                font-size: 28px;
+                margin-bottom: 30px;
+            }
+            
+            input[type="email"] {
+                padding: 14px;
+                font-size: 16px;
+            }
+            
+            .continue-btn {
+                padding: 14px;
+                font-size: 16px;
+            }
+            
+            .signup-btn {
+                padding: 12px 24px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .header {
+                min-height: 60px;
+            }
+            
+            .header-container {
+                padding: 0 15px;
+            }
+            
+            .logo-text {
+                font-size: 20px;
+            }
+            
+            .logo-tagline {
+                display: none;
+            }
+            
+            .title {
+                font-size: 24px;
+                margin-bottom: 25px;
+            }
+            
+            .container {
+                padding: 0 15px;
+                margin: 30px auto;
+            }
+            
+            .footer-links a {
+                display: block;
+                margin: 8px 0;
+            }
         }
     </style>
 </head>
@@ -200,7 +335,6 @@
             <form>
                 <div class="form-group">
                    <label for="email">Email Address:<span style="color: red;">*</span></label>
-
                     <input type="email" id="email" name="email" placeholder="Enter your email address">
                 </div>
 
@@ -213,7 +347,7 @@
 
             <!-- SIGN UP SECTION -->
             <div class="signup-section">
-                <div class="signup-text">Don't have an account? <p style= "color: #0056a6;"> Sign up for a free account</p></div>
+                <div class="signup-text">Don't have an account? <p>Sign up for a free account</p></div>
                 <a href="#" class="signup-btn">Sign Up</a>
             </div>
         </div>
